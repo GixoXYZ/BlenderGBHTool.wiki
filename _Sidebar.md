@@ -1,2 +1,3 @@
 - [Home](./Home)
-- [Installation](./Installation)
+- [GBH Tool's Manual](https://gixoxyz.github.io/GBHToolDocs/)
+- [Links](./Links)
